@@ -218,7 +218,7 @@ export default function WorldMap() {
               className="inline-block w-2.5 h-2.5 border"
               style={{ backgroundColor: REMOTE_FILL, borderColor: REMOTE_FILL }}
             />
-            <span>Worked Remotely With</span>
+            <span>Remote Work</span>
           </div>
         </div>
       </div>
